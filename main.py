@@ -1,3 +1,3 @@
 def add_numbers(a, b):
-    # ОШИБКА: должно быть a + b
-    return a - b
+    # Fixed: return sum instead of difference
+    return a + b
